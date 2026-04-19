@@ -1,0 +1,14 @@
+# Netlify configuration for the Next.js frontend.
+# In the Netlify dashboard → Site configuration → Build & deploy,
+# set "Base directory" to:  frontend
+# (so Netlify runs this file from the frontend/ folder)
+
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
